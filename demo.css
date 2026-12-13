@@ -1,0 +1,6 @@
+body .demo-bar{display:flex;justify-content:center;align-items:center;gap:18px;background:#362039;color:white;font:600 13px/1.5 Arial,sans-serif;padding:7px 4px;position:relative;z-index:50}
+.demo-bar a{color:#ffe5b8!important;text-decoration:underline}
+.demo-link,.demo-note{display:block;max-width:1000px;padding:20px;margin:12px auto;background:#fff2e4;color:#44243e;text-align:center}
+body #page #masthead{position:relative!important;top:auto!important}
+@media(max-width:921px){body.demo-open #ast-mobile-header .ast-mobile-header-content,body.demo-open #ast-mobile-header .main-header-bar-navigation,body.demo-open #ast-mobile-header .ast-builder-menu-mobile,body.demo-open #ast-mobile-header nav,body.demo-open #ast-mobile-header nav ul{display:block!important;visibility:visible!important;height:auto!important;opacity:1!important}}
+body #page .elementor-element{animation:none!important;transition:none!important}body .rl-intro{opacity:1!important}
